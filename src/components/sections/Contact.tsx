@@ -2,8 +2,8 @@
 
 import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
-import { Mail, Phone, Send } from 'lucide-react';
-import { FaWhatsapp, FaInstagram } from 'react-icons/fa';
+import { Mail, Send } from 'lucide-react';
+import { FaInstagram, FaFacebook } from 'react-icons/fa';
 
 export default function Contact() {
   const t = useTranslations('Contact');
@@ -32,15 +32,20 @@ export default function Contact() {
             className="w-full lg:w-1/3 space-y-8"
           >
             <div className="flex items-start gap-4">
-              <div className="w-12 h-12 bg-primary/20 rounded-lg flex items-center justify-center text-primary flex-shrink-0">
-                <Phone />
+              <div className="w-12 h-12 bg-tropical/20 rounded-lg flex items-center justify-center text-tropical flex-shrink-0">
+                <FaInstagram className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="text-xl font-bold mb-1">Phone / WhatsApp</h3>
-                <p className="text-gray-400">+381 60 123 4567</p>
-                <a href="https://wa.me/381601234567" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline text-sm mt-1 inline-flex items-center gap-1">
-                  {t('whatsapp')} <FaWhatsapp />
-                </a>
+                <h3 className="text-xl font-bold mb-1">Social Media</h3>
+                <p className="text-gray-400">@la_gozadera_events</p>
+                <div className="flex gap-4 mt-2">
+                    <a href="https://www.instagram.com/la_gozadera_events/" target="_blank" rel="noopener noreferrer" className="text-tropical hover:text-white transition-colors">
+                        <FaInstagram size={24} />
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61584693636093" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-white transition-colors">
+                        <FaFacebook size={24} />
+                    </a>
+                </div>
               </div>
             </div>
 
@@ -51,19 +56,6 @@ export default function Contact() {
               <div>
                 <h3 className="text-xl font-bold mb-1">Email</h3>
                 <p className="text-gray-400">info@lagozaderaevents.com</p>
-              </div>
-            </div>
-
-            <div className="flex items-start gap-4">
-              <div className="w-12 h-12 bg-tropical/20 rounded-lg flex items-center justify-center text-tropical flex-shrink-0">
-                <FaInstagram className="w-6 h-6" />
-              </div>
-              <div>
-                <h3 className="text-xl font-bold mb-1">Instagram</h3>
-                <p className="text-gray-400">@la_gozadera_events</p>
-                <a href="https://instagram.com/la_gozadera_events" target="_blank" rel="noopener noreferrer" className="text-tropical hover:underline text-sm mt-1">
-                  Follow us
-                </a>
               </div>
             </div>
           </motion.div>

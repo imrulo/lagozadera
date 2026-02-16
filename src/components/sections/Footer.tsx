@@ -15,10 +15,15 @@ export default function Footer() {
           <p className="text-gray-500 text-sm">© {currentYear} La Gozadera Events. {t('rights')}</p>
         </div>
         
-        <div className="flex gap-6">
-          <a href="#" className="text-gray-400 hover:text-white transition-colors text-xl"><FaInstagram /></a>
-          <a href="#" className="text-gray-400 hover:text-white transition-colors text-xl"><FaFacebook /></a>
-          <a href="#" className="text-gray-400 hover:text-white transition-colors text-xl"><FaTwitter /></a>
+        <div className="flex flex-col items-center md:items-end gap-4">
+          <div className="flex gap-6">
+            <a href="https://www.instagram.com/la_gozadera_events/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors text-xl"><FaInstagram /></a>
+            <a href="https://www.facebook.com/profile.php?id=61584693636093" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors text-xl"><FaFacebook /></a>
+            {/* <a href="#" className="text-gray-400 hover:text-white transition-colors text-xl"><FaTwitter /></a> */}
+          </div>
+          <a href="https://wa.link/6difl3" target="_blank" rel="noopener noreferrer" className="text-xs text-gray-600 hover:text-primary transition-colors">
+            Made with ❤️ by imrulo.eth
+          </a>
         </div>
       </div>
     </footer>
