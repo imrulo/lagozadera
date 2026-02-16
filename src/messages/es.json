@@ -1,0 +1,71 @@
+{
+  "Index": {
+    "title": "La Gozadera Events",
+    "description": "Experiencias latinas premium en Belgrado"
+  },
+  "Navigation": {
+    "home": "Inicio",
+    "events": "Eventos",
+    "gallery": "Galería",
+    "about": "Filosofía",
+    "services": "Experiencias",
+    "testimonials": "Comunidad",
+    "contact": "Reservas"
+  },
+  "Hero": {
+    "badge": "La Experiencia Definitiva",
+    "title": "Vibras Que Encienden el Alma",
+    "subtitle": "Más que fiestas, creamos momentos. Sumérgete en una atmósfera donde la elegancia se encuentra con la pasión latina en el corazón de Belgrado.",
+    "cta": "Reservar Experiencia",
+    "cta_secondary": "Membresía VIP"
+  },
+  "Events": {
+    "title": "Próximos Encuentros",
+    "subtitle": "Agenda Exclusiva",
+    "book_now": "Asegura tu Lugar",
+    "sold_out": "Lista de Espera",
+    "date": "Fecha",
+    "time": "Hora",
+    "location": "Ubicación",
+    "price": "Acceso"
+  },
+  "Services": {
+    "title": "Experiencias Sensoriales",
+    "subtitle": "Un Viaje para los Sentidos",
+    "experiences_title": "Atmósfera Inmersiva",
+    "experiences_desc": "Luces, sonido de alta fidelidad y una curaduría musical que te transporta directamente al Caribe.",
+    "vip_title": "Acceso VIP & Bottle Service",
+    "vip_desc": "Disfruta de la noche con privacidad, servicio personalizado y las mejores etiquetas internacionales.",
+    "private_title": "Eventos Privados",
+    "private_desc": "Diseñamos celebraciones a medida con catering gourmet latino y entretenimiento de primer nivel."
+  },
+  "Testimonials": {
+    "title": "Voces de la Tribu",
+    "subtitle": "Momentos Compartidos",
+    "testimonial1": "La energía es indescriptible. No es solo salir, es pertenecer a algo especial.",
+    "testimonial2": "Sofisticación y diversión pura. El mejor lugar para desconectar y sentir la vida.",
+    "testimonial3": "Una joya en Belgrado. La música, la gente, el ambiente... todo es de otro nivel."
+  },
+  "Gallery": {
+    "title": "Instantes Eternos",
+    "subtitle": "Nuestra Esencia Visual"
+  },
+  "About": {
+    "title": "Nuestra Filosofía",
+    "subtitle": "El Arte de Celebrar",
+    "content": "La Gozadera no es un lugar, es un estado mental. Nacimos para desafiar lo convencional, fusionando la calidez latina con la sofisticación europea. No vendemos comida ni bebidas; creamos escenarios donde suceden historias inolvidables, donde la música conecta almas y cada noche es una celebración de la vida misma."
+  },
+  "Contact": {
+    "title": "Conecta con Nosotros",
+    "subtitle": "Únete a la Celebración",
+    "name": "Nombre Completo",
+    "email": "Correo Electrónico",
+    "message": "Tu Mensaje o Solicitud VIP",
+    "send": "Enviar Solicitud",
+    "whatsapp": "Reserva por WhatsApp"
+  },
+  "Footer": {
+    "rights": "Todos los derechos reservados. Diseñando experiencias desde 2024.",
+    "follow_us": "Síguenos"
+  }
+}

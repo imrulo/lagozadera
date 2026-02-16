@@ -1,0 +1,71 @@
+{
+  "Index": {
+    "title": "La Gozadera Events",
+    "description": "Premium Latin experiences in Belgrade"
+  },
+  "Navigation": {
+    "home": "Home",
+    "events": "Events",
+    "gallery": "Gallery",
+    "about": "Philosophy",
+    "services": "Experiences",
+    "testimonials": "Community",
+    "contact": "Reservations"
+  },
+  "Hero": {
+    "badge": "The Ultimate Experience",
+    "title": "Vibes That Ignite the Soul",
+    "subtitle": "More than parties, we create moments. Immerse yourself in an atmosphere where elegance meets Latin passion in the heart of Belgrade.",
+    "cta": "Book Experience",
+    "cta_secondary": "VIP Membership"
+  },
+  "Events": {
+    "title": "Upcoming Gatherings",
+    "subtitle": "Exclusive Agenda",
+    "book_now": "Secure Your Spot",
+    "sold_out": "Waitlist",
+    "date": "Date",
+    "time": "Time",
+    "location": "Location",
+    "price": "Access"
+  },
+  "Services": {
+    "title": "Sensory Experiences",
+    "subtitle": "A Journey for the Senses",
+    "experiences_title": "Immersive Atmosphere",
+    "experiences_desc": "Lights, high-fidelity sound, and musical curation that transports you directly to the Caribbean.",
+    "vip_title": "VIP Access & Bottle Service",
+    "vip_desc": "Enjoy the night with privacy, personalized service, and the best international labels.",
+    "private_title": "Private Events",
+    "private_desc": "We design bespoke celebrations with gourmet Latin catering and top-tier entertainment."
+  },
+  "Testimonials": {
+    "title": "Voices of the Tribe",
+    "subtitle": "Shared Moments",
+    "testimonial1": "The energy is indescribable. It's not just going out, it's belonging to something special.",
+    "testimonial2": "Sophistication and pure fun. The best place to disconnect and feel alive.",
+    "testimonial3": "A gem in Belgrade. The music, the people, the atmosphere... everything is next level."
+  },
+  "Gallery": {
+    "title": "Eternal Moments",
+    "subtitle": "Our Visual Essence"
+  },
+  "About": {
+    "title": "Our Philosophy",
+    "subtitle": "The Art of Celebration",
+    "content": "La Gozadera is not a place, it's a state of mind. We were born to challenge the conventional, fusing Latin warmth with European sophistication. We don't sell food or drinks; we create stages where unforgettable stories happen, where music connects souls, and every night is a celebration of life itself."
+  },
+  "Contact": {
+    "title": "Connect With Us",
+    "subtitle": "Join the Celebration",
+    "name": "Full Name",
+    "email": "Email Address",
+    "message": "Your Message or VIP Request",
+    "send": "Send Request",
+    "whatsapp": "Book via WhatsApp"
+  },
+  "Footer": {
+    "rights": "All rights reserved. Designing experiences since 2024.",
+    "follow_us": "Follow us"
+  }
+}
