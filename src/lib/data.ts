@@ -9,33 +9,13 @@ export const heroImages = [
 export const events = [
   {
     id: 1,
-    title: "Noche de Carnaval",
-    date: "2026-03-20",
+    title: "PRIMER ANIVERSARIO – LA GOZADERA EVENTS",
+    date: "2026-03-14",
     time: "22:00",
-    location: "La Gozadera, Belgrade",
-    image: "https://res.cloudinary.com/dhedmpc0f/image/upload/v1771229814/SaveInsta.to_621842602_17882717226444641_3689270723959875970_n_jqir8v.jpg",
-    description: "Una explosión de colores, ritmos y sabores. Vive la magia del carnaval.",
+    location: "Club Budućnost, Belgrade",
+    image: "https://res.cloudinary.com/dhedmpc0f/image/upload/v1771229814/SaveInsta.to_621811900_17882717256444641_5887821101689822382_n_l7dr0u.jpg",
+    description: "¡La fiesta latina más caliente de la ciudad cumple 1 año! Noche de ritmo, banderas latinas y energía explosiva.",
     price: "1000 RSD"
-  },
-  {
-    id: 2,
-    title: "Havana Nights VIP",
-    date: "2026-03-27",
-    time: "21:00",
-    location: "La Gozadera, Belgrade",
-    image: "https://res.cloudinary.com/dhedmpc0f/image/upload/v1771229814/SaveInsta.to_621689270_17882717265444641_4971204847974632786_n_gkcpt2.jpg",
-    description: "Exclusividad, puros y el mejor ron añejo en un ambiente sofisticado.",
-    price: "VIP Only"
-  },
-  {
-    id: 3,
-    title: "Tropical Sunday Brunch",
-    date: "2026-04-03",
-    time: "12:00",
-    location: "La Gozadera, Belgrade",
-    image: "https://res.cloudinary.com/dhedmpc0f/image/upload/v1771229814/SaveInsta.to_621822692_17882717274444641_3773399227937892583_n_ypfxv8.jpg",
-    description: "Gastronomía caribeña fusión y música en vivo para cerrar la semana.",
-    price: "A la carte"
   }
 ];
 
